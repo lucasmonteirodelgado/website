@@ -45,7 +45,6 @@
     ]},
     { "title": "Selected Publications", "selected": [48, 78, 3, 8] },
     { "title": "Peer-Reviewed Publications", "publications": "published", "note": "Asterisks denote co-first authorship." },
-    { "title": "Manuscripts Accepted or in Press", "publications": "accepted", "note": "Asterisks denote co-first authorship." },
     { "title": "Editorial Activity", "reviewer": "Ad hoc peer reviewer" },
     { "title": "Professional Memberships", "lines": [
       { "text": "American Society of Plastic Surgeons", "right": "2026 – Present" }
