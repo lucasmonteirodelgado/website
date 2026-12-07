@@ -21,7 +21,7 @@ concurrency: cv-build
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       # Always build from the newest main: runs queue up (concurrency), and a queued run must include what the
       # previous one committed, or its commit conflicts with it
