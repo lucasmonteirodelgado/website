@@ -8,15 +8,15 @@
     { "title": "Education", "items": [
       { "head": "Federal University of Minas Gerais (UFMG)", "right": "Belo Horizonte, Brazil", "sub": "Doctor of Medicine (MD)", "subRight": "Jul. 2021 – Jun. 2027" }
     ]},
+    { "title": "Licensure", "lines": [
+      { "text": "United States Medical Licensing Examination (USMLE) Step 1: Pass", "right": "Mar. 2026" },
+      { "text": "USMLE Step 2 CK: expected", "right": "Mid-2027", "site": false }
+    ]},
     { "title": "U.S. Clinical Experience", "items": [
       { "head": "George Washington University School of Medicine and Health Sciences, Department of Surgery", "right": "Washington, DC",
         "sub": "Sub-Internship in Colorectal and Thoracic Surgery", "subRight": "Oct. 2026 – Nov. 2026" },
       { "sub": "Sub-Internship in General Surgery", "subRight": "Nov. 2026 – Dec. 2026",
         "body": "Supervisor: Juliet Lee, MD, MA, FACS." }
-    ]},
-    { "title": "Licensure", "lines": [
-      { "text": "United States Medical Licensing Examination (USMLE) Step 1: Pass", "right": "Mar. 2026" },
-      { "text": "USMLE Step 2 CK: expected", "right": "Mid-2027", "site": false }
     ]},
     { "title": "Research Experience", "items": [
       { "head": "Federal University of Minas Gerais, Department of Surgery", "right": "Belo Horizonte, Brazil",
